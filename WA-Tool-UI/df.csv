@@ -1,0 +1,6 @@
+,s_no,sender_profile,sender_number,receiver_number,name,company,brand,message
+0,1,sender1,6379113226,9092125790,Anjutha,HCL,Audi,"Hi {name}, hope you're doing well. We wanted to follow up on your interest in purchasing a new {brand} vehicle. Are you ready to take the next step and drive away in your dream car?"
+1,2,sender2,8688977412,6379113226,Kumar,AM Cars,Benz,"Hi {name}, this is {company}. We're excited to inform you that your {brand} is now ready for delivery. Please let us know a convenient time to hand over the keys."
+2,3,sender3,9092125790,6379113226,Merlin,AM Motors,Rolls Royce,"Hi {name}, this is {company}. We're excited to inform you that your {brand} is now ready for delivery. Please let us know a convenient time to hand over the keys."
+3,4,sender 2,918688977412,9698139245,Prem kumar,Autosherpa,Suzuki,"Hello {name}, hope you're doing well, this is {company}, home of {brand} vehicles."
+4,5,sender 3,919092125790,9092125788,Unknown,Idamtat,Benz,"Hello {name}, hope you're having a great day from all of us at {company}, home of amazing {brand} experiences!"
